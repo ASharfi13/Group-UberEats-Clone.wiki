@@ -81,4 +81,31 @@
 * Navigating to the Restaurant Details page at `“restaurants/restaurant_id”` should also not display the review.
 * If I click “No”, the modal should disappear and the review should remain there.
 
-# Feature List 
+# Features List 
+## Users: 
+* User should be able to create an account. 
+* User should be able to log in with an existing account. 
+* User should be able to access a wallet and add funds to their wallets. 
+
+
+## Restaurants: 
+* User should be able to create a Restaurant.
+* User should be able to delete a Restaurant.
+* User should be able to update a Restaurant. 
+* User should be able to delete a Restaurant. 
+
+## Menu Items: 
+* User should be able to create a Menu Item.
+* User should be able to delete a Menu Item.
+* User should be able to update a Menu Item. 
+* User should be able to delete a Menu Item. 
+
+## Shoppping Cart: 
+* User should be able to add Menu Items to their cart. 
+* User should be able to remove Menu Items from their cart. 
+* User should be able to checkout and view a history of their latest order. 
+
+## Reviews: 
+* User should be able to create a Review. 
+* User should be able to delete a Review. 
+* User should be able to see their Reviews on the Restaurant Details page. 
