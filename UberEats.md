@@ -27,18 +27,16 @@
 
 ### Shopping-Cart
 * Either a logged-in or unauthorized user can add Menu Items to the shopping cart from the Restaurant details page.
-    * On the Restaurant Details page, I can click on a menu item, and a modal will pop up and allow me to add it to the shopping cart via a button called “Add To Cart”.
+    * On the Restaurant Details page, I can click on a button that says "Add To Cart" in the menu item card, and a modal will pop up letting me know that I've added the menu item to the shopping.
     * I should be able to access my cart on any page in the Nav Bar.
-    * Clicking on my cart will allow me to see a summarized list of all the menu items in the cart and if I click on a menu item in the cart, a modal will pop up and allow me to remove it from the cart via the button “Remove Item”.
-    * I should also see a plus sign at the bottom of the summarized list and when I click on it, it should redirect me to the Restaurant’s Detail page at `“/restaurants/:restaurant_id"`.
+    * Clicking on my cart will allow me to see a summarized list of all the menu items in the cart. On the restaurant details page, after adding a menu item to my cart, a button titled "Remove Item From Cart" will appear. Clicking on it will allow me to remove the menu item from the cart.
     * If I attempt to add Menu Items from a different Restaurant to my cart, a warning modal will pop up and inform me if I want to create a new cart. It will also inform me that creating a new cart will delete the old cart.
 
 ### Check-out (logged-in only)
-* As a logged-in user at the checkout page, I should be able to see how much money I have in my wallet, the menu items (details of each menu item and price) I have in my cart, the total price at the bottom, and a purchase button.
+* As a logged-in user at cart modal, I should be able to see how much money I have in my wallet, the menu items (details of each menu item and price) I have in my cart, the total price at the bottom, and a "Check Out" button.
     * If I have enough funds in my wallet, the purchase button will be active and I can checkout successfully.
-    * If not the button will be disabled and an ‘Add Funds’ button will appear on the page. Clicking on the ‘Add Funds’ button will take me to the Add Funds page at `“/add-funds”` where I can add more money to my wallet.
-    * After successfully checking out, it should take me to the orders page at `“/orders”` where I will be able to see my latest order.
-    * If I click on my latest order, it should take me to the Order Details page at `“/orders/order_id”` where I will be able to see all of the Menu Items I ordered and their price (digital receipt) and an ETA on when it will arrive.
+    * If not and I attempt to click the "Check Out" button, a modal will appear letting me know I have insufficient funds. I can add funds to my wallet by clicking on the ‘Add Funds’ button in the profile drop-down menu. Clicking on the ‘Add Funds’ button will take me to the Add Funds page at `“/add-funds”` where I can add more money to my wallet.
+    * After successfully checking out, it should take me to the orders page at `“/orders”` where I will be able to see my latest order and it's details.
 
 ### Creating A New Restaurant (logged-in only)
 * As a logged-in user, if I am on the home page I should see and be able to click on my profile icon and that should redirect me to my profile page at `"/users/user_id”`. While on my profile page, I should be able to see and click on a button that says “Create New Restaurant”.
