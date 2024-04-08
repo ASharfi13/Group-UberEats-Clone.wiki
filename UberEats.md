@@ -1,7 +1,7 @@
 # Group1 UberEats Clone
 
 ## Database Schema
-![alt text](<DatabaseSchema.png>)
+![Untitled (6)](https://github.com/ASharfi13/Group-UberEats-Clone/assets/141050946/9a175ab4-2bf7-4a53-a066-1860f48d39d8)
 ## User Stories
 
 ## Users
